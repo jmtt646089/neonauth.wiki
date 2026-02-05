@@ -1,5 +1,7 @@
 Welcome to the neonauth wiki!
 
+"build": "npm install @neondatabase/neon-js react-router-dom && npm list @neondatabase/neon-js && npm list | grep neon && tsc -b && vite build",
+
 # Components Reference
 https://neon.com/docs/auth/reference/ui-components  
 
