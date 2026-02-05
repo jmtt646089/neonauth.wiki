@@ -10,5 +10,6 @@ automatically redirects unauthenticated users to the sign-in page. If the user i
 代码在这里  
 https://github.com/better-auth-ui/better-auth-ui/blob/main/src/components/redirect-to-sign-in.tsx  
 
-
+Sign in with Google Button  代码
+https://github.com/better-auth-ui/better-auth-ui/blob/main/src/components/auth/provider-button.tsx
 
