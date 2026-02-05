@@ -10,8 +10,12 @@ automatically redirects unauthenticated users to the sign-in page. If the user i
 代码在这里  
 https://github.com/better-auth-ui/better-auth-ui/blob/main/src/components/redirect-to-sign-in.tsx  
 
-# Sign in with Google Button 按钮的代码
+# Sign in with Google Button 按钮的代码  
+AuthView -> Provider Button ->  
 https://github.com/better-auth-ui/better-auth-ui/blob/main/src/components/auth/provider-button.tsx  
+onClick={doSignInSocial} 
+
+
 
 
 # 浏览器输入域名后最先访问的是静态网站？ or 后台Workers?
